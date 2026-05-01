@@ -3,5 +3,10 @@ __pycache__/
 *.pyc
 .ipynb_checkpoints/
 data/raw/
-data/processed/
+# Ignore everything directly under data/processed/ except the weekly snapshot
+# directory — that one is the whole point of building a git-tracked longitudinal
+# history week over week.
+data/processed/*
+!data/processed/team_pitching_health/
+!data/processed/team_pitching_health/**
 .pybaseball_cache/
